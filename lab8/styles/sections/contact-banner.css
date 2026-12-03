@@ -1,0 +1,30 @@
+.contact-banner {
+  background-color: var(--color-primary);
+  padding: 48px 0;
+}
+
+.contact-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.contact-banner-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-white);
+  margin-bottom: 6px;
+}
+
+.contact-banner-text {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.contact-banner-phone {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-accent);
+  white-space: nowrap;
+}

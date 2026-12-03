@@ -1,0 +1,25 @@
+.navbar {
+  background-color: var(--color-primary);
+}
+
+.navbar-list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 36px;
+  height: 54px;
+}
+
+.navbar-link {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-white);
+  transition: color 0.2s ease;
+}
+
+.navbar-link:hover,
+.navbar-link--active {
+  color: var(--color-accent);
+}
