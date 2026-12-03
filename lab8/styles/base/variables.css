@@ -14,7 +14,9 @@
   --container-width: 1140px;
   --min-page-width: 1180px;
 
-  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --shadow-card:
+    0 10px 30px rgba(0, 0, 0, 0.08),
+    0 -6px 20px rgba(0, 0, 0, 0.05);
   --shadow-item: 0 4px 16px rgba(0, 0, 0, 0.05);
   --radius-sm: 4px;
   --radius-pill: 50px;

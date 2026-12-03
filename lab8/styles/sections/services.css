@@ -1,6 +1,7 @@
 .services {
   background-color: var(--color-white);
   padding-bottom: 90px;
+  margin-top: 30px;
 }
 
 .services-grid {
@@ -17,7 +18,6 @@
 .service-card {
   position: relative;
   z-index: 3;
-  margin-top: -70px;
   background-color: var(--color-white);
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow-card);

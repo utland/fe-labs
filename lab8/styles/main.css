@@ -10,3 +10,6 @@
 @import url('./sections/about.css');
 @import url('./sections/tips.css');
 @import url('./sections/contact-banner.css');
+
+@import url('./responsive/tablet-layout.css');
+@import url('./responsive/mobile-layout.css');
